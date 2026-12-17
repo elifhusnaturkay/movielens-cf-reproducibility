@@ -1,0 +1,20 @@
+[project]
+name = "movielens-cf-reproducibility"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "catboost>=1.2",
+    "keras>=3.0",
+    "matplotlib>=3.8",
+    "numba>=0.60",
+    "numpy>=2.0",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "scikit-surprise==1.1.5",
+    "scipy>=1.11",
+    "tabicl>=2.0",
+    "torch>=2.2",
+    "transformers>=4.40",
+    "umap-learn>=0.5",
+    "xgboost>=2.0",
+]
